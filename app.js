@@ -6,7 +6,7 @@ const notesRouter = require('./controllers/notes')
 const userRouter = require('./controllers/users')
 const middleware = require('./utils/middleware')
 const config = require('./utils/config')
-//importing moongose 3
+
 const mongoose = require('mongoose')
 const loginRouter = require('./controllers/login')
 mongoose.set('strictQuery', false)
